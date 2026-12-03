@@ -1,11 +1,25 @@
-name: Radar empresarial de La Gaceta del Oeste
+name: Validación del radar empresarial - La Gaceta del Oeste
+
 on:
   workflow_dispatch:
+
 permissions:
   contents: read
+
 jobs:
-  estado:
+  validar:
     runs-on: ubuntu-latest
     steps:
-      - name: Estado de adaptación
-        run: echo "Automatización pausada. Requiere catálogo territorial y fuentes de Zona Oeste verificados."
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validar scripts y controles de seguridad
+        run: python -m unittest discover -s tests -v
+
+      - name: Estado de publicación
+        run: echo "Radar sin publicación automática: falta aprobar el catálogo territorial de Zona Oeste."
