@@ -3,7 +3,7 @@
 
 **Bajada:** Noticias, negocios y actualidad del partido.  
 **Cobertura:** Belén de Zona Oeste, Garín, Ingeniero Maschwitz, Maquinista Savio, Matheu y Loma Verde.  
-**Posicionamiento:** Medio digital comercial y empresarial, con periodismo local profesional e independencia editorial.
+**Posicionamiento:** Medio digital comercial y empresarial de Zona Oeste, integrante del ecosistema comunicacional de POTENCIA, el espacio político de María Eugenia Talerico. Su orientación editorial es republicana liberal, alineada ideológicamente con POTENCIA y María Eugenia Talerico. La cobertura distingue noticias, análisis y opinión, y se apoya en fuentes identificadas y verificación documental.
 
 ## Misión
 Informar sobre la vida económica, productiva, institucional y social de la región de Zona Oeste; dar visibilidad a quienes producen y trabajan; y ofrecer información útil para vecinos, empresas, comercios e instituciones.

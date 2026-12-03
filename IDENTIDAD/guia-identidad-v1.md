@@ -1,9 +1,12 @@
-# Guía de identidad v1 — La Gaceta del Norte
+# Guía de identidad v1 — La Gaceta del Oeste
 
 **Estado:** dirección visual propuesta; requiere aprobación final.
 
+## Pertenencia y declaración editorial
+La Gaceta del Oeste integra el ecosistema comunicacional de POTENCIA, el espacio político de María Eugenia Talerico. Su orientación editorial es republicana liberal y mantiene alineamiento ideológico con POTENCIA y María Eugenia Talerico. Esta declaración debe aparecer de forma discreta debajo de la cabecera, antes de la navegación, bajo el rótulo “DECLARACIÓN DE PRINCIPIOS”, y también en el pie institucional.
+
 ## Personalidad
-Institucional, cercana, rigurosa, moderna y vinculada a la actividad productiva del partido. Debe parecer un medio periodístico, no una agencia de publicidad ni una cuenta partidaria.
+Institucional, cercana, rigurosa, moderna y vinculada a la actividad productiva del partido. Debe conservar identidad periodística propia, con transparencia explícita sobre su pertenencia al ecosistema comunicacional de POTENCIA y su orientación editorial.
 
 ## Logotipo
 - Wordmark principal: “LA GACETA” en serif editorial, con “DEL NORTE” como línea secundaria.
