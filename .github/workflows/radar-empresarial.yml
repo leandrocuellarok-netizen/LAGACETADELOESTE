@@ -1,6 +1,11 @@
 name: Validación del radar empresarial - La Gaceta del Oeste
 
 on:
+  push:
+    paths:
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/radar-empresarial.yml"
   workflow_dispatch:
 
 permissions:
