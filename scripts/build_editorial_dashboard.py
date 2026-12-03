@@ -23,7 +23,7 @@ if not (ROOT / "DATA" / "ZONA_OESTE" / "catalogo_validado.json").is_file():
     raise SystemExit("Panel pausado: falta DATA/ZONA_OESTE/catalogo_validado.json con cobertura verificada.")
 NEWS_DIR = ROOT / "noticias"
 ARCHIVE_FILE = NEWS_DIR / "index.html"
-OUTPUT_FILE = ROOT / "DATA" / "ZONA OESTE" / "panel-editorial.json"
+OUTPUT_FILE = ROOT / "DATA" / "ZONA_OESTE" / "panel-editorial.json"
 LOCAL_TZ = ZoneInfo("America/Argentina/Buenos_Aires")
 
 LOCALITIES = (
