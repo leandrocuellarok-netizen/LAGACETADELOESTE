@@ -6,10 +6,10 @@
 La Gaceta del Oeste integra el ecosistema comunicacional de POTENCIA, el espacio político de María Eugenia Talerico. Su orientación editorial es republicana liberal y mantiene alineamiento ideológico con POTENCIA y María Eugenia Talerico. Esta declaración debe aparecer de forma discreta debajo de la cabecera, antes de la navegación, bajo el rótulo “DECLARACIÓN DE PRINCIPIOS”, y también en el pie institucional.
 
 ## Personalidad
-Institucional, cercana, rigurosa, moderna y vinculada a la actividad productiva del partido. Debe conservar identidad periodística propia, con transparencia explícita sobre su pertenencia al ecosistema comunicacional de POTENCIA y su orientación editorial.
+Institucional, cercana, rigurosa, moderna y vinculada a la actividad productiva de la región. Debe conservar identidad periodística propia, con transparencia explícita sobre su pertenencia al ecosistema comunicacional de POTENCIA y su orientación editorial.
 
 ## Logotipo
-- Wordmark principal: “LA GACETA” en serif editorial, con “DEL NORTE” como línea secundaria.
+- Wordmark principal: “LA GACETA” en serif editorial, con “DEL OESTE” como línea secundaria.
 - Versión horizontal para cabecera web.
 - Versión compacta para avatar y favicon.
 - Evitar escudos municipales, símbolos partidarios o elementos que sugieran oficialidad pública.
