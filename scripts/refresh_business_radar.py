@@ -32,8 +32,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if not (ROOT / "DATA" / "ZONA_OESTE" / "catalogo_validado.json").is_file():
     raise SystemExit("Radar pausado: falta DATA/ZONA_OESTE/catalogo_validado.json con localidades y fuentes verificadas.")
 NEWS_DIR = ROOT / "noticias"
-DATA_FILE = ROOT / "DATA" / "ZONA OESTE" / "radar-empresarial.json"
-RUNS_FILE = ROOT / "DATA" / "ZONA OESTE" / "radar-empresarial-runs.json"
+DATA_FILE = ROOT / "DATA" / "ZONA_OESTE" / "radar-empresarial.json"
+RUNS_FILE = ROOT / "DATA" / "ZONA_OESTE" / "radar-empresarial-runs.json"
 HOME_FILE = ROOT / "index.html"
 RADAR_FILE = ROOT / "radar-empresarial" / "index.html"
 LOCAL_TZ = ZoneInfo("America/Argentina/Buenos_Aires")
@@ -459,7 +459,7 @@ def render_home_section(data) -> str:
         '<p>' + esc(summary) + '</p>'
         '<p>El contador considera fichas individuales publicadas con localidad explícita, categoría empresarial, fecha del hecho, fuentes enlazadas, hora de consulta y nota de alcance. Las detecciones RSS no suman cobertura editorial.</p>'
         '<div class="newsgrid" aria-label="Cobertura empresarial por localidad">' + ''.join(cards) + '</div>'
-        '<p class="archive-link"><a href="radar-empresarial/">Ver radar empresarial completo</a> · Última consulta: ' + esc(checked) + ' · <a href="DATA/ZONA OESTE/radar-empresarial.json">Datos y trazabilidad</a> · <a href="DATA/ZONA OESTE/investigacion-brechas-empresariales-2026-12-02.json">Investigación de brechas</a></p>'
+        '<p class="archive-link"><a href="radar-empresarial/">Ver radar empresarial completo</a> · Última consulta: ' + esc(checked) + ' · <a href="DATA/ZONA_OESTE/radar-empresarial.json">Datos y trazabilidad</a> · <a href="DATA/ZONA_OESTE/investigacion-brechas-empresariales-2026-12-02.json">Investigación de brechas</a></p>'
         '</section>\n' + END_MARKER
     )
 
@@ -505,7 +505,7 @@ def render_radar_page(data) -> str:
         '<p class="archive-intro">' + esc(intro) + '</p>\n'
         + ''.join(sections) +
         '<p class="editorial-note">La cobertura se calcula desde páginas individuales publicadas en noticias/. Cada ficha contabilizada debe incluir fecha del hecho, categoría empresarial, localidad explícita, fuente enlazada, hora de consulta y nota de alcance. Una fuente consultada acredita trazabilidad, no verificación independiente. Las notas distritales no se asignan a una localidad.</p>\n'
-        '<div class="backline"><a href="../index.html">← Volver a la portada</a><a href="../DATA/ZONA OESTE/radar-empresarial.json">Consultar datos y trazabilidad</a> · <a href="../DATA/ZONA OESTE/investigacion-brechas-empresariales-2026-12-02.json">Investigación de brechas</a></div></main>\n'
+        '<div class="backline"><a href="../index.html">← Volver a la portada</a><a href="../DATA/ZONA_OESTE/radar-empresarial.json">Consultar datos y trazabilidad</a> · <a href="../DATA/ZONA_OESTE/investigacion-brechas-empresariales-2026-12-02.json">Investigación de brechas</a></div></main>\n'
         '<footer class="footer"><div class="wrap"><a class="brand" href="../index.html">La Gaceta de Zona Oeste</a><p>Información empresarial local con atribución y límites de evidencia.</p></div></footer></body></html>'
     )
 
