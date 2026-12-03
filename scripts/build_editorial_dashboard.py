@@ -16,6 +16,11 @@ from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
+
+# Safety gate: this inherited prototype still assumes Escobar localities and articles.
+# It must not build public indicators until the West Zone dataset is validated.
+if not (ROOT / "DATA" / "ZONA_OESTE" / "catalogo_validado.json").is_file():
+    raise SystemExit("Panel pausado: falta DATA/ZONA_OESTE/catalogo_validado.json con cobertura verificada.")
 NEWS_DIR = ROOT / "noticias"
 ARCHIVE_FILE = NEWS_DIR / "index.html"
 OUTPUT_FILE = ROOT / "DATA" / "ZONA OESTE" / "panel-editorial.json"

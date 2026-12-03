@@ -26,6 +26,11 @@ from zoneinfo import ZoneInfo
 import build_editorial_dashboard as editorial_dashboard
 
 ROOT = Path(__file__).resolve().parents[1]
+
+# Safety gate: this inherited prototype still contains Escobar-specific locality rules.
+# It must not run for La Gaceta del Oeste until a verified regional catalogue is approved.
+if not (ROOT / "DATA" / "ZONA_OESTE" / "catalogo_validado.json").is_file():
+    raise SystemExit("Radar pausado: falta DATA/ZONA_OESTE/catalogo_validado.json con localidades y fuentes verificadas.")
 NEWS_DIR = ROOT / "noticias"
 DATA_FILE = ROOT / "DATA" / "ZONA OESTE" / "radar-empresarial.json"
 RUNS_FILE = ROOT / "DATA" / "ZONA OESTE" / "radar-empresarial-runs.json"
