@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eee7d9">
+<meta name="description" content="La Gaceta del Norte: noticias, instituciones, economía y vida cotidiana de las localidades de la región.">
+<title>La Gaceta del Norte — Diario digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Libre+Baskerville:wght@400;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eee7d9;--paper2:#f8f4eb;--ink:#211d18;--muted:#71695e;--line:#8b8173;--red:#762d28;--soft:#ded4c3;--dark:#24211d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 'Libre Baskerville',Georgia,serif}
+a{color:inherit;text-decoration:none}a:hover{color:var(--red)}.wrap{width:min(1200px,calc(100% - 36px));margin:auto}
+.utility{border-bottom:1px solid var(--line);font:12px 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.08em}.utility .wrap{display:flex;justify-content:space-between;gap:12px;padding:8px 0}
+.mast{text-align:center;padding:17px 0 9px}.mast .edition{font:12px 'Oswald',sans-serif;letter-spacing:.22em;text-transform:uppercase}.mast h1{font:clamp(43px,8vw,88px)/1 'UnifrakturMaguntia',serif;margin:5px 0 0;font-weight:400}.mast .motto{font:italic 13px 'Libre Baskerville',serif;letter-spacing:.02em;margin:3px 0 13px}
+.mast-rule{border-top:3px double var(--ink);border-bottom:1px solid var(--ink);height:7px}
+.nav{display:flex;justify-content:center;gap:clamp(10px,2vw,24px);flex-wrap:wrap;padding:11px 0;border-bottom:3px double var(--ink);font:600 13px 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.035em}
+.editionline{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:7px 0;font:12px 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.08em}
+.editorial-declaration{text-align:center;border-bottom:1px solid var(--line);padding:11px 12px 9px;margin:0 auto 4px;max-width:1050px}.editorial-declaration p{font:italic 13px/1.55 'Libre Baskerville',Georgia,serif;color:#51493f;margin:0 auto 5px;max-width:900px}.editorial-declaration time{display:block;text-align:left;max-width:1050px;margin:0 auto;font:11px 'Oswald',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.breaking{margin:15px 0;padding:7px 10px;background:var(--dark);color:var(--paper2);font:600 13px 'Oswald',sans-serif;letter-spacing:.1em;text-transform:uppercase}
+h2,h3,h4{font-family:'Libre Baskerville',Georgia,serif;line-height:1.18} .label{font:700 11px 'Oswald',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.lead{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;border-bottom:3px double var(--ink);padding:13px 0 22px}.lead h2{font-size:clamp(32px,5vw,58px);margin:8px 0}.lead p{font-size:15px;color:#4e473e}.heroimg{display:block;width:100%;height:100%;min-height:290px;object-fit:cover;border:1px solid var(--line)}
+.leadmeta{font:12px 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.cols{display:grid;grid-template-columns:1fr 300px;gap:24px;padding:22px 0}.section-title{display:flex;align-items:baseline;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:7px;margin:5px 0 14px}.section-title h2{font-size:25px;margin:0}.section-title span{font:12px 'Oswald',sans-serif;text-transform:uppercase;color:var(--muted)}
+.newsgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.article-thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:0 0 9px;border:1px solid var(--line);background:var(--soft)}.article{border-bottom:1px solid var(--line);padding:0 0 15px}.article h3{font-size:21px;margin:6px 0}.article p{font-size:13px;color:#5d554b;margin:0}.placeholder{height:135px;background:var(--soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:#645a4e;font:12px 'Oswald',sans-serif;text-transform:uppercase;margin-bottom:9px}
+.ad{border:2px solid var(--ink);outline:1px solid var(--ink);outline-offset:3px;text-align:center;padding:14px 10px;margin:10px 5px 23px;background:rgba(255,255,255,.16)}.ad strong{display:block;font:700 25px 'Oswald',sans-serif;letter-spacing:.08em}.ad span{display:block;font-size:11px;color:var(--muted);margin-top:3px}.ad small{font:11px 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.12em;color:var(--red)}
+.sidebarbox{border-top:3px double var(--ink);padding:12px 0;margin:0 0 19px}.sidebarbox h3{font-size:19px;margin:0 0 9px}.sideitem{padding:9px 0;border-top:1px solid var(--line)}.sideitem b{display:block;font-size:13px}.sideitem small{font:11px 'Oswald',sans-serif;color:var(--red);text-transform:uppercase}
+.section{padding:18px 0 10px;border-top:3px double var(--ink)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.localities{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--ink)}.localities a{padding:13px 10px;border:1px solid var(--line);text-align:center;font:600 14px 'Oswald',sans-serif;text-transform:uppercase}.localities a:hover{background:var(--soft)}.market-quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0}.market-quick-card{display:block;border:1px solid var(--line);padding:10px 12px;background:rgba(255,255,255,.12)}.market-quick-card strong{display:block;font:600 13px 'Oswald',sans-serif;text-transform:uppercase}.market-quick-card span{display:block;font-size:11px;line-height:1.4;color:var(--muted);margin-top:4px}.market-quick-card:hover{background:var(--soft)}
+.smallad{border:1px solid var(--ink);padding:16px;text-align:center}.smallad strong{font:700 20px 'Oswald',sans-serif;display:block}.smallad p{font-size:12px;margin:5px 0}
+.footer{margin-top:34px;background:var(--paper);color:var(--ink);padding:27px 0;border-top:3px double var(--ink)}.footer-mark{display:block;width:min(280px,70%);height:auto;margin:18px auto 0;background:var(--paper)}.footer .brand{font:44px 'UnifrakturMaguntia',serif}.footer p{font-size:12px;color:#51493f}.footerlinks{display:flex;gap:16px;flex-wrap:wrap;font:12px 'Oswald',sans-serif;text-transform:uppercase;border-top:1px solid var(--line);padding-top:12px}
+@media(max-width:800px){.market-quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lead,.cols{grid-template-columns:1fr}.lead .heroimg{min-height:210px}.cols{gap:10px}.three{grid-template-columns:1fr 1fr}.localities{grid-template-columns:repeat(2,1fr)}.editionline{font-size:10px}.mast .motto{font-size:11px}}
+@media(max-width:480px){.market-quick-grid{grid-template-columns:1fr}.wrap{width:min(100% - 24px,1200px)}.newsgrid{grid-template-columns:1fr}.three{grid-template-columns:1fr}.nav{gap:9px;font-size:12px}.utility .wrap{font-size:10px}.mast h1{font-size:48px}}
+ .article h3 a{text-decoration:none}.article h3 a:hover{text-decoration:underline}
+
+.editorial-dashboard .dashboard-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:12px 0}
+.editorial-dashboard .dashboard-stat{border:1px solid var(--line);padding:11px 13px;background:rgba(255,255,255,.16);min-width:0}
+.editorial-dashboard .dashboard-stat strong{display:block;font:600 28px/1.1 'Oswald',sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.editorial-dashboard .dashboard-stat span{display:block;margin-top:5px;font:11px 'Oswald',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.editorial-dashboard .dashboard-localities{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--ink);margin-top:12px}
+.editorial-dashboard .dashboard-locality{padding:10px;border:1px solid var(--line);min-width:0}
+.editorial-dashboard .dashboard-locality h3{font-size:14px;margin:0 0 5px}
+.editorial-dashboard .dashboard-locality p{font-size:11px;line-height:1.45;margin:0 0 5px;color:var(--muted)}
+.editorial-dashboard .dashboard-locality small{font:11px 'Oswald',sans-serif;text-transform:uppercase;letter-spacing:.03em;color:var(--red)}
+.editorial-dashboard .dashboard-latest,.editorial-dashboard .dashboard-gaps{font-size:12px;margin:10px 0 0}
+.editorial-dashboard .dashboard-loading{font-size:13px;color:var(--muted);padding:12px 0}
+@media(max-width:800px){.editorial-dashboard .dashboard-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.editorial-dashboard .dashboard-localities{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.editorial-dashboard .dashboard-stats{grid-template-columns:1fr}.editorial-dashboard .dashboard-localities{grid-template-columns:1fr}}
+
+
+.editorial-dashboard .dashboard-categories{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px}
+.editorial-dashboard .dashboard-category{border:1px solid var(--line);padding:5px 8px;background:rgba(255,255,255,.16);font:11px 'Oswald',sans-serif;color:var(--muted)}
+.editorial-dashboard .dashboard-category-heading{font:700 11px 'Oswald',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.editorial-dashboard .dashboard-latest a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.editorial-dashboard .dashboard-record-quality{font-size:11px;line-height:1.5;color:var(--muted);margin:6px 0 0;padding:8px 10px;border-left:3px solid var(--line);background:rgba(255,255,255,.12)}
+
+
+.editorial-dashboard .dashboard-queue-wrap{margin:14px 0;padding:12px;border:1px solid var(--line);background:rgba(255,255,255,.18)}
+.editorial-dashboard .dashboard-queue-title{font:600 15px 'Oswald',sans-serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 5px}
+.editorial-dashboard .dashboard-queue-note,.editorial-dashboard .dashboard-queue-empty{font-size:11px;line-height:1.5;color:var(--muted);margin:5px 0 10px}
+.editorial-dashboard .dashboard-queue{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;list-style:none;padding:0;margin:0}
+.editorial-dashboard .dashboard-queue-item{min-width:0;padding:10px 0;border-top:1px solid var(--line)}
+.editorial-dashboard .dashboard-queue-item a{font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.editorial-dashboard .dashboard-queue-meta,.editorial-dashboard .dashboard-queue-action{font-size:10px;line-height:1.45;color:var(--muted);margin:4px 0 0;overflow-wrap:anywhere}
+.editorial-dashboard .dashboard-queue-action{color:var(--red)}
+@media(max-width:800px){.editorial-dashboard .dashboard-queue{grid-template-columns:1fr}}
+
+
+#destacadas-mes{border-top:0;padding-top:8px}.monthly-highlights .article{background:rgba(255,255,255,.12);padding:12px;border:1px solid var(--line)}
+.map-intro{max-width:850px;font-size:14px;color:#51493f}.map-toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:13px 0;font:12px 'Oswald',sans-serif;text-transform:uppercase}.map-toolbar select{background:var(--paper2);border:1px solid var(--line);padding:8px 10px;color:var(--ink);font:13px 'Libre Baskerville',serif}.map-toolbar label{font-weight:700}.map-loading{padding:20px;text-align:center;color:var(--muted)}#vilanova-map{height:470px;border:1px solid var(--ink);background:#e4ddce;z-index:1}.map-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font:11px 'Oswald',sans-serif;color:var(--muted);padding:8px 0}.map-note{font-size:11px;color:var(--muted);max-width:900px}.leaflet-popup-content{font:13px/1.5 'Libre Baskerville',serif}.leaflet-popup-content a{color:var(--red);text-decoration:underline}
+@media(max-width:600px){#vilanova-map{height:390px}.map-toolbar{align-items:stretch}.map-toolbar select{flex:1;min-width:45%}}
+</style>
+<meta property="og:locale" content="es_AR">
+<meta property="og:site_name" content="La Gaceta del Norte">
+<meta property="og:type" content="website">
+<meta property="og:title" content="La Gaceta del Norte — Diario digital">
+<meta property="og:description" content="La Gaceta del Norte: noticias, instituciones, economía y vida cotidiana de las localidades de la región.">
+<meta property="og:url" content="https://leandrocuellarok-netizen.github.io/lagacetadeloeste/">
+<meta property="og:image" content="https://leandrocuellarok-netizen.github.io/lagacetadeloeste/gacetanorte-leandrocuellar-png.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La Gaceta del Norte - Medio local con orientación editorial favorable a POTENCIA, el espacio político de María Eugenia Talerico">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="La Gaceta del Norte — Diario digital">
+<meta name="twitter:description" content="La Gaceta del Norte: noticias, instituciones, economía y vida cotidiana de las localidades de la región.">
+<meta name="twitter:image" content="https://leandrocuellarok-netizen.github.io/lagacetadeloeste/gacetanorte-leandrocuellar-png.png">
+<link rel="canonical" href="https://leandrocuellarok-netizen.github.io/lagacetadeloeste/">
+</head>
+<body>
+<div class="utility"><div class="wrap"><span>Edición digital · Zona Norte de Buenos Aires</span><span>Información, instituciones y vida local</span></div></div>
+<header class="wrap">
+ <div class="mast"><div class="edition">Un medio local con orientación editorial favorable a POTENCIA, el espacio político de María Eugenia Talerico.</div><h1>La Gaceta del Norte</h1><div class="mast-rule"></div></div>
+ <nav class="nav" aria-label="Secciones principales">
+  <a href="noticias/">Archivo</a><a href="radar-empresarial/">Empresas locales</a><a href="publicidad/">Publicidad</a>
+ </nav>
+ <div class="editorial-declaration"><p>Todo medio debe expresar con claridad su orientación editorial: qué principios defiende, desde qué perspectiva interpreta la realidad y qué valores guían su mirada sobre la sociedad.</p><time id="date" aria-label="Fecha de edición">Fecha de edición</time></div>
+</header>
+<main class="wrap" id="portada">
+ <div class="breaking">NOTICIAS MÁS RELEVANTES Y ACTUALIZADAS DE MARÍA EUGENIA TALERICO</div>
+<section class="section talerico-updates" id="talerico-actualidad" aria-labelledby="talerico-title">
+ <div class="section-title"><h2 id="talerico-title">María Eugenia Talerico en los medios</h2><span>Últimas intervenciones y repercusiones</span></div>
+ <div class="newsgrid">
+  <article class="article"><div class="label">Entrevista · 28 de noviembre de 2026</div><h3><a href="https://noticiasyprotagonistas.com/actualidad/maria-eugenia-talerico-la-corte-ha-puesto-en-evidencia-un-sistema-judicial-que-esta-funcionando-muy-mal/" target="_blank" rel="noopener noreferrer">Talerico: “La Corte ha puesto en evidencia un sistema judicial que está funcionando muy mal”</a></h3><p>En diálogo radial, analizó el fallo de la Corte sobre la causa de la mansión de Pilar y cuestionó al Gobierno por sus compromisos de transparencia e institucionalidad.</p><p class="leadmeta">Entrevista: 26/11/2026 · Publicación: 28/11/2026 · Fuente: Noticias y Protagonistas</p></article>
+  <article class="article"><div class="label">Política y Justicia · 25 de noviembre de 2026</div><h3><a href="https://www.clarin.com/politica/uba-premio-juez-borinsky-cuestionado-corte-pedido-juicio-politico_0_aiGCEGCYlD.amp.html" target="_blank" rel="noopener noreferrer">La UBA distinguió a Borinsky mientras avanzaba el pedido de juicio político impulsado por Talerico</a></h3><p>La cobertura informó sobre la mención académica al camarista y recordó la denuncia presentada por Talerico ante el Consejo de la Magistratura tras el fallo cuestionado por la Corte.</p><p class="leadmeta">Publicación: 25/11/2026 · Fuente: Clarín</p></article>
+  <article class="article"><div class="label">Entrevista radial · 23 de noviembre de 2026</div><h3><a href="https://www.lu22.com.ar/2026/11/23/maria-eugenia-talerico-lo-que-no-pudo-el-kirchnerismo-con-la-justicia--lo-logra-este-gobierno" target="_blank" rel="noopener noreferrer">Talerico cuestionó al Gobierno y advirtió sobre el deterioro institucional</a></h3><p>En declaraciones radiales, vinculó la independencia judicial con la confianza pública y el riesgo país. Sus afirmaciones sobre presuntos acuerdos político-judiciales son planteos de la dirigente.</p><p class="leadmeta">Publicación: 23/11/2026 · Fuente: LU22</p></article>
+  <article class="article"><div class="label">Entrevista · 20 de noviembre de 2026</div><h3><a href="https://amdelplata.com/maria-eugenia-talerico-denuncio-al-gobierno-por-el-caso-afa-hay-una-complicidad-muy-grande-para-la-impunidad-de-los-jerarcas/" target="_blank" rel="noopener noreferrer">Talerico denunció una presunta complicidad para favorecer a dirigentes de la AFA</a></h3><p>En diálogo con AM 1030, explicó su pedido de juicio político contra dos camaristas y cuestionó la intervención de funcionarios nacionales en el caso. Las acusaciones se presentan como declaraciones de Talerico.</p><p class="leadmeta">Publicación: 20/11/2026 · Fuente: AM del Plata</p></article>
+ </div>
+</section>
+<section class="section monthly-highlights" id="destacadas-mes">
+ <div class="section-title"><h2>Cuatro destacadas del mes</h2><span>Selección editorial · últimos 30 días</span></div>
+ <div class="newsgrid">
+  <article class="article"><div class="label">Garín y Belén de Zona Oeste · Economía e industria</div><h3><a href="noticias/honecker-cierre-planta-garin-2026.html">Hönecker cerró su planta en Garín y frenó un proyecto industrial en Belén</a></h3><p>La fábrica empleaba a más de 30 personas. Las fuentes no informaron la situación laboral individual; la planta de Ingeniero Maschwitz continúa operativa.</p></article>
+  <article class="article"><div class="label">Ingeniero Maschwitz · Sociedad y participación vecinal</div><h3><a href="noticias/maschwitz-reclamo-vecinal-relocacion-planta-baterias-2026.html">Vecinos de Maschwitz marcharon para pedir la relocalización de la planta de baterías</a></h3><p>La movilización del 21 de noviembre reclamó trasladar el proyecto a una zona industrial. No se pudo verificar una nueva convocatoria vecinal para el 2 de diciembre.</p></article>
+  <article class="article"><div class="label">Ingeniero Maschwitz · Energía e instituciones</div><h3><a href="noticias/bess-maschwitz-suspension-60-dias.html">Genneia: el proyecto BESS en Maschwitz sigue suspendido y espera una nueva evaluación</a></h3><p>El Municipio frenó las obras por 60 días. Genneia dijo que continuará el diálogo; la relocalización y la continuidad del proyecto siguen en evaluación.</p></article>
+  <article class="article"><div class="label">Zona Norte de Buenos Aires · Salud e instituciones</div><h3><a href="noticias/martin-fierro-salud-escobar-acceso-equitativo-2026.html">Zona Oeste obtuvo el Martín Fierro de la Salud en la categoría Acceso Equitativo</a></h3><p>El Municipio fue distinguido en la ceremonia de APTRA del 1 de diciembre. El premio reconoce una categoría, pero no constituye una auditoría de resultados sanitarios.</p></article>
+ </div>
+</section>
+<section class="section" id="actualidad">
+ <div class="section-title"><h2>Cuatro últimas publicaciones</h2><span>Ordenadas por fecha y hora de publicación · sin repetir las destacadas</span></div>
+ <div class="newsgrid">
+  <article class="article"><div class="label">24 de Febrero · Gestión pública</div><h3><a href="noticias/24-febrero-conecta-votacion-proyectos-2026.html">La página de CONECTA sigue mostrando abierta la votación de 14 proyectos en 24 de Febrero</a></h3><p>La plataforma municipal aún muestra la votación abierta, aunque un aviso oficial había fijado el cierre para el 25 de septiembre. No se publicaron resultados ni un nuevo plazo.</p><p class="leadmeta">Publicada: 02/12/2026 · 03:58 ART</p><p class="leadmeta">Verificada: 02/12/2026 · 15:17 ART</p></article>
+  <article class="article"><div class="label">Matheu y Belén de Zona Oeste · Transporte</div><h3><a href="noticias/ramal-503-matheu-estacion-2026.html">La línea 503 sumó un ramal que conecta la terminal de Zona Oeste con la estación de Matheu</a></h3><p>El ramal H conecta Belén con Matheu. El Municipio anunció su inicio para la semana del 9 de noviembre y un medio local informó que comenzó a operar esa semana.</p><p class="leadmeta">Publicada: 02/12/2026 · 02:05 ART</p></article>
+  <article class="article"><div class="label">Belén de Zona Oeste · Política e instituciones</div><h3><a href="noticias/hcd-escobar-sesion-extraordinaria-dni-animal-adopcion-2026.html">El HCD tratará el DNI animal y nuevas medidas de adopción responsable</a></h3><p>La sesión extraordinaria está convocada para el 2 de diciembre a las 17. Los proyectos todavía deben debatirse.</p><p class="leadmeta">Publicada: 01/12/2026 · 20:58 ART</p></article>
+  <article class="article"><div class="label">Cuatro localidades · Servicios públicos</div><h3><a href="noticias/recoleccion-ramas-cronograma-cuatro-localidades-diciembre-2026.html">Recolección de ramas: el cronograma de diciembre alcanza a cuatro localidades</a></h3><p>Radio Cromo publicó fechas atribuidas al cronograma municipal para Maquinista Savio, Garín, Loma Verde y Belén. El enlace oficial no pudo verificarse durante la consulta.</p><p class="leadmeta">Publicada: 01/12/2026 · 20:58 ART</p></article>
+ </div>
+ <p class="archive-link"><a href="noticias/">Ver todas las publicaciones del archivo</a></p>
+</section> 
+<section class="section" id="vilanova-ai-map">
+ <div class="section-title"><h2>Vilanova AI Map Zona Oeste</h2><span>Mapa territorial inteligente</span></div>
+ <p class="map-intro">Comercios, empresas, universidades, centros culturales e instituciones de las siete localidades de la región.</p>
+ <div class="map-toolbar">
+  <label for="vam-category">Categoría</label><select id="vam-category"><option value="">Todas</option><option value="comercio">Comercios</option><option value="empresa">Empresas e industria</option><option value="educacion">Universidades y educación</option><option value="cultura">Cultura</option><option value="municipal">Instituciones municipales</option><option value="institucion">Otras instituciones</option></select>
+  <label for="vam-locality">Localidad</label><select id="vam-locality"><option value="">Todas</option><option>Belén de Zona Oeste</option><option>Garín</option><option>Ingeniero Maschwitz</option><option>Maquinista Savio</option><option>Matheu</option><option>Loma Verde</option><option>24 de Febrero</option></select>
+ </div>
+ <div id="vilanova-map" role="region" aria-label="Mapa interactivo de comercios e instituciones del Zona Norte de Buenos Aires"><p class="map-loading">Cargando cartografía abierta…</p></div>
+ <div class="map-foot"><span>Cartografía © OpenStreetMap contributors</span></div>
+</section>
+ <div class="ad" id="publicidad"><small>Espacio comercial de la edición</small><strong>PUBLICITE AQUÍ</strong><span>Su comercio, empresa o institución puede anunciar en La Gaceta del Norte.</span></div>
+
+
+ <div class="ad"><small>Edición comercial</small><strong>PUBLICITE AQUÍ</strong><span>Publicidad identificada, independiente de la cobertura periodística.</span></div>
+ <section class="section"><div class="section-title"><h2>Clasificados y servicios</h2><span>El diario de todos los días</span></div><div class="three"><div class="smallad"><strong>CLASIFICADOS</strong><p>Empleos · Servicios · Ofrecidos</p><small>PUBLICITE AQUÍ</small></div><div class="smallad"><strong>AGENDA</strong><p>Actividades · Instituciones · Comunidad</p></div><div class="smallad"><strong>AVISOS</strong><p>Comunicados · Edictos · Convocatorias</p></div></div></section>
+ <p class="leadmeta" style="padding:16px 0">La Gaceta identifica sus fuentes, atribuye declaraciones y distingue información, opinión y publicidad. Cada noticia cuenta con una página individual y un archivo de consulta.</p>
+</main>
+<footer class="footer"><div class="wrap"><div class="brand">La Gaceta del Norte</div><p>Medio local de la Zona Norte de Buenos Aires, con orientación editorial favorable a POTENCIA, el espacio político de María Eugenia Talerico. Información con respeto por las instituciones y responsabilidad periodística.</p><div class="footerlinks"><a href="#publicidad">Publicidad</a><a href="#actualidad">Correcciones</a><a href="#portada">Contacto</a><a href="#portada">Política editorial</a><img class="footer-mark" src="gacetanorte-leandrocuellar-png.png" alt="Monograma G y N de La Gaceta del Norte"></div></div></footer>
+<script>
+const now=new Date();document.getElementById('date').textContent=new Intl.DateTimeFormat('es-AR',{weekday:'long',day:'2-digit',month:'long',year:'numeric',timeZone:'America/Argentina/Buenos_Aires'}).format(now);
+</script>
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+(async function(){
+ const mapEl=document.getElementById('vilanova-map'); if(!mapEl||!window.L)return;
+ const map=L.map('vilanova-map').setView([-34.35,-58.75],11);
+ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+ let records=[],markers=[];
+ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ function draw(){
+  markers.forEach(m=>map.removeLayer(m));markers=[];
+  const cat=document.getElementById('vam-category').value,loc=document.getElementById('vam-locality').value;
+  const filtered=records.filter(r=>(!cat||r.category===cat)&&(!loc||r.locality===loc)&&Number.isFinite(Number(r.lat))&&Number.isFinite(Number(r.lon)));
+  filtered.forEach(r=>{
+   const google=r.google_maps_url||('https://www.google.com/maps/search/?api=1&query='+encodeURIComponent([r.name,r.address,r.locality,'Buenos Aires'].filter(Boolean).join(', ')));
+   const popup='<strong>'+esc(r.name)+'</strong><br>'+esc(r.category_label||r.category)+' · '+esc(r.locality)+'<br>'+esc(r.address||'Ubicación aproximada')+'<br><small>Verificado: '+esc(r.verified_at||'Sin fecha')+'</small><br><a href="'+esc(google)+'" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>'+(r.source_url?'<br><a href="'+esc(r.source_url)+'" target="_blank" rel="noopener noreferrer">Fuente del registro</a>':'');
+   const marker=L.marker([Number(r.lat),Number(r.lon)]).bindPopup(popup).addTo(map);markers.push(marker);
+  });
+
+ }
+ try{
+  const response=await fetch('DATA/ZONA OESTE/vilanova-ai-map.json',{cache:'no-store'});if(!response.ok)throw new Error('No se pudo leer el directorio');
+  const data=await response.json();records=Array.isArray(data.places)?data.places:[];
+  draw();document.getElementById('vam-category').addEventListener('change',draw);document.getElementById('vam-locality').addEventListener('change',draw);
+
+ }catch(e){console.error('No se pudo cargar el directorio territorial.',e);}
+})();
+</script></body></html>
